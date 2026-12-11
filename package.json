@@ -8,6 +8,6 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "miniflare": "^4.20260730.0"
+    "miniflare": "^5.0.0"
   }
 }
